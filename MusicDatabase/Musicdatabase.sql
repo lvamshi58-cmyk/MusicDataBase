@@ -496,3 +496,14 @@ WHERE SONG_NAME='Inkem Inkem Inkem Kaavaale';
 
 
 SELECT SONG_NAME FROM SONG WHERE GENRE='Melody';
+SELECT SONG_NAME FROM SONG WHERE GENRE='Melody';
+CREATE TABLE Reviews (
+    review_id VARCHAR(20) PRIMARY KEY,
+    song_id VARCHAR(20),
+    rating INT,
+    comment VARCHAR(255)
+);
+
+INSERT INTO Reviews VALUES
+('r001','s001',5,'Excellent song'),
+('r002','s002',4,'Very good song');
